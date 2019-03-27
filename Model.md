@@ -33,7 +33,7 @@ $user = new Users();
 $user->name = "CreBast";
 $user->psw = "123";
 $user->email = "creb@123.com";
-$user->Save();
+$user->save();
 ```
 Example 2:
 ```
@@ -47,7 +47,7 @@ Save object on database :
 ```
 $user = new Users();
 $user->name = "Bastien"; // Actually not on DB
-$user->Save(); // Now yes
+$user->save(); // Now yes
 ```
 ### get(condition = null, $arr = array())
 Get list of 'Users' with condition :
