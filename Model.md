@@ -16,13 +16,11 @@ Example 2:
 ```
 class Users extends Model
 {
-    public $name, $psw, $email, $id;
-    public function __construct($name, $password, $mail = "test", $id = null)
-    {
-        $this->id = $id;
-        $this->name = $name;
-        $this->psw = $password;
-        $this->email = $mail;
+    public $name, $firstName, $psw, $email, $id;
+
+    public function getInitials(){
+       $initials = substr($this->firstName, 0, 3);
+       return $initials .= substr($this->name, 0, 3);
     }
 }
 ```
