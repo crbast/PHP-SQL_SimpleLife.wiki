@@ -125,7 +125,7 @@ Return the first user returned :
 $user = Users::get()->first();
 // Return the first user returned. If nothing : null
 ```
-### lastOrDefault()
+### lastOrDefault(default value = null)
 Return the last user returned. With default value if nothing :
 ```
 $user = Users::get()->lastOrDefault(false);
