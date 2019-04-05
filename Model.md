@@ -79,7 +79,7 @@ $all_names = Users::all("name");
 ### allDistinct()
 Return all values of field on list (distinct) :
 ```
-$all_names = Users::all("name");
+$all_names = Users::allDistinct("name");
 // Return : array(Bastien, José, ...)
 ```
 
