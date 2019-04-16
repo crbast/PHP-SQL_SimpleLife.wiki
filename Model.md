@@ -1,6 +1,6 @@
 # Prerequisites
 - An already structured database must exist
-- The **SLSQL** script must be imported
+- Include **autoload_slsql.php**
 
 # How to use?
 
