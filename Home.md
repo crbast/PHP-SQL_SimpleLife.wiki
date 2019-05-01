@@ -20,7 +20,7 @@ $result = slsql::go('SELECT * FROM user WHERE id = ?', array("1"));
 echo var_dump($result);
 ```
 
-# 🧾 Commands (object slsql)
+# 📝 Methods (object slsql)
 
 ## Contruct($params)
 `IN : $params = array([dbName*, host, dbType, user, psw ])`
@@ -52,7 +52,7 @@ Send Request.
 - [status] = true(OK)/false(Problem),
 - [message] = Exception message => if [status] = false
 
-# 🧾 Commands (static)
+# 📝 Methods (static)
 ## go($request, $array)
 Send Request.
 
