@@ -7,6 +7,8 @@
 ## Create new Model
 Example 1:
 ```
+use slsql\Model\Model;
+
 class Users extends Model
 {
     public $name, $psw, $email, $id;
@@ -14,6 +16,8 @@ class Users extends Model
 ```
 Example 2:
 ```
+use slsql\Model\Model;
+
 class Users extends Model
 {
     public $name, $firstName, $psw, $email, $id;
