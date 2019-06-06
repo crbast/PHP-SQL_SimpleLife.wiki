@@ -1,8 +1,8 @@
 # Prerequisites
 - An already structured database must exist
-- Include **autoload_slsql.php**
+- A working configuration file
 
-# How to use?
+# How to use? 🤔
 
 ## Create new Model
 Example 1:
