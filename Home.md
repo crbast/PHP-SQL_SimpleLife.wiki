@@ -1,70 +1,31 @@
 # 📔 Documentation
 
-### Standard implementation
+## Use composer 🎶
+
+### Installation
+
+`composer install crbast/slsql`
+
+### Configuration
+
+By default the configuration file is located in: `/vendor/crbast/slsql/src/Config.php`
+
+It is possible to override this file by creating a configuration file in this way (no matter the path of the file):
+***
+**_Config.php_**
 ```
-$db = new slsql(array("dbName" => "myDB"));
-$db->connect();
-$result = $db->send('SELECT * FROM user WHERE id = ?', array("1"))
-echo var_dump($result);
+<?php namespace slsql;
+
+class Config
+{
+    const dbType = 'mysql',
+    dbName = 'slsql_test',
+    host = '127.0.0.1:3306',
+    user = 'root',
+    password = '123';
+}
 ```
-**Simplified**
-```
-$db = new slsql(array("dbName" => "myDB"));
-$result = $db->send('SELECT * FROM user WHERE id = ?', array("1"))
-echo var_dump($result);
-```
+And include it in your `autoload`
 
-### Static implementation
-```
-$result = slsql::go('SELECT * FROM user WHERE id = ?', array("1"));
-echo var_dump($result);
-```
-
-# 📝 Methods (object slsql)
-
-## Contruct($params)
-`IN : $params = array([dbName*, host, dbType, user, psw ])`
-
-**Required*
-
-## connect()
-Not mandatory. During "send()" method the object creates the connection if it does not exist.
-
-Connect to database. 
-
-**Return :**
-- [status] = true(OK)/false(Problem),
-- [message] = Exception message => if [status] = false
-
-## send($query, $params)
-Send Request.
-
-**!!! send($query, $params) -> https://secure.php.net/manual/en/pdo.prepare.php**
-
-**IN : ($request, $array) :**
-
-- Request : sql request
-- Array: Array with data insertion
-
-**Return :**
-
-- [value] = result,
-- [status] = true(OK)/false(Problem),
-- [message] = Exception message => if [status] = false
-
-# 📝 Methods (static)
-## go($request, $array)
-Send Request.
-
-!! The parameters are in the .env file
-
-**IN : ($request, $array) :**
-
-- Request : sql request
-- Array: Array with data insertion
-
-**Return :**
-
-- [value] = result,
-- [status] = true(OK)/false(Problem),
-- [message] = Exception message => if [status] = false
+### Have fun
+Create your own models! **->** [Documentation - Model](https://github.com/CrBast/PHP-SQL_SimpleLife/wiki/Model)
