@@ -97,7 +97,7 @@ $number = Users::count();
 ### countWhere(condition = null, $arr = array())
 Count with condition :
 ```
-$number = Users::countWhere('name = ?', array('Bastien');
+$number = Users::countWhere('name = ?', array('Bastien'));
 // Return : number
 ```
 
