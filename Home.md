@@ -4,7 +4,9 @@
 
 ### Installation
 
-`composer install crbast/slsql`
+```bash
+> composer install crbast/slsql
+```
 
 ### Configuration
 
@@ -13,7 +15,7 @@ By default the configuration file is located in: `/vendor/crbast/slsql/src/Confi
 It is possible to override this file by creating a configuration file in this way (no matter the path of the file):
 ***
 **_Config.php_**
-```
+```php
 <?php namespace slsql;
 
 class Config
