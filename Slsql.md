@@ -1,21 +1,21 @@
 # 📔 Documentation
 
 ### Standard implementation
-```
+```php
 $db = new slsql(array("dbName" => "myDB"));
 $db->connect();
 $result = $db->send('SELECT * FROM user WHERE id = ?', array("1"))
 echo var_dump($result);
 ```
 **Simplified**
-```
+```php
 $db = new slsql(array("dbName" => "myDB"));
 $result = $db->send('SELECT * FROM user WHERE id = ?', array("1"))
 echo var_dump($result);
 ```
 
 ### Static implementation
-```
+```php
 $result = slsql::go('SELECT * FROM user WHERE id = ?', array("1"));
 echo var_dump($result);
 ```
